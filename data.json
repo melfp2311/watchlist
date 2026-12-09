@@ -2,6 +2,62 @@
   "movies": {
     "toWatch": [
       {
+        "id": "u-qtcuubt",
+        "title": "Artificial",
+        "genre": "Comedy",
+        "year": null,
+        "rating": "",
+        "notes": ""
+      },
+      {
+        "id": "u-b59aqvr",
+        "title": "The Further Mis-Adventures of Cliff Booth",
+        "genre": "Action",
+        "year": null,
+        "rating": "",
+        "notes": ""
+      },
+      {
+        "id": "u-fimsvyl",
+        "title": "Teenage Sex and Death at Camp Miasma",
+        "genre": "Horror",
+        "year": null,
+        "rating": "",
+        "notes": ""
+      },
+      {
+        "id": "u-a0viynr",
+        "title": "Victorian Psycho",
+        "genre": "Horror",
+        "year": null,
+        "rating": "",
+        "notes": ""
+      },
+      {
+        "id": "u-9sey2hy",
+        "title": "Buddy",
+        "genre": "Horror",
+        "year": null,
+        "rating": "",
+        "notes": ""
+      },
+      {
+        "id": "u-m0ujbgv",
+        "title": "Fjord",
+        "genre": "Drama",
+        "year": null,
+        "rating": "",
+        "notes": ""
+      },
+      {
+        "id": "u-gfnzqpk",
+        "title": "Stardust: A Story of Love and Architecture",
+        "genre": "Documentary",
+        "year": null,
+        "rating": "",
+        "notes": ""
+      },
+      {
         "id": "u-3289244",
         "title": "The others",
         "genre": "Horror",
@@ -3488,6 +3544,46 @@
   },
   "shows": {
     "toWatch": [
+      {
+        "id": "u-ubp45k3",
+        "title": "The Body",
+        "genre": "Thriller",
+        "year": null,
+        "rating": "",
+        "notes": ""
+      },
+      {
+        "id": "u-cbj4ihw",
+        "title": "The Good Daughter",
+        "genre": "Drama",
+        "year": null,
+        "rating": "",
+        "notes": ""
+      },
+      {
+        "id": "u-dpleh7b",
+        "title": "Rivals",
+        "genre": "Drama",
+        "year": null,
+        "rating": "",
+        "notes": ""
+      },
+      {
+        "id": "u-de2ngss",
+        "title": "Below",
+        "genre": "Horror",
+        "year": null,
+        "rating": "",
+        "notes": ""
+      },
+      {
+        "id": "u-iccg6ji",
+        "title": "Nobody Wants This (Temporada 3)",
+        "genre": "Romance",
+        "year": null,
+        "rating": "",
+        "notes": ""
+      },
       {
         "id": "u-finw35m",
         "title": "Oobah: scams for a better tomorrow",
